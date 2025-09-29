@@ -1,0 +1,13 @@
+# Sample Confusion Matrix (Logistic Regression)
+| Actual \ Predicted | Setosa | Versicolor | Virginica |
+| ------------------ | ------ | ---------- | --------- |
+| **Setosa**         | 10     | 0          | 0         |
+| **Versicolor**     | 0      | 9          | 1         |
+| **Virginica**      | 0      | 0          | 10        |
+
+Accuracy: ~96%
+
+# project completed in 2022 
+# done by maanasa panchakarla
+# received a internship and course completion certificate by verzeo
+# course duration: 2 months
